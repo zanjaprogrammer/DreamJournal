@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "47269918980",
+    "project_id": "quoteexplorer-c1889",
+    "storage_bucket": "quoteexplorer-c1889.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:47269918980:android:9c92e6b5610549e2f37851",
+        "android_client_info": {
+          "package_name": "com.example.dream_journal"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "47269918980-o55gighq1sf6sqfofq3jffld65dh4tdv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDe_9Fl6z4q0zqOJ54xg92vvzSi-g5LnY0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "47269918980-o55gighq1sf6sqfofq3jffld65dh4tdv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "47269918980-a9qp0c8ucmts0qsuiusfgiii3vv1f8lb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.dreamJournal"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
